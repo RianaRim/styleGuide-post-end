@@ -1,0 +1,22 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  width: 100%;
+  height: 100%;
+  margin: 0 auto;
+  background-color: rgb(13, 13, 13);
+  scroll-behavior: smooth;
+}
+:root {
+  --color-black: #1313;
+  --color-white: #f8f8f8;
+  --color-green: #08f33e;
+  --color-grey: #8c8c8c;
+}
+
+h1 {
+  font-family: 'Grid Type';
+  font-size: 10rem;
+  color: var(--color-white);
+}
